@@ -59,7 +59,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="AcHgGeuZgWO_tFWzLEnh" name="Page-2">
-    <mxGraphModel dx="2412" dy="2024" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2147" dy="2024" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -332,40 +332,37 @@
           <mxGeometry height="142" width="164" x="752.88" y="3115.3" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-97" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;&lt;b&gt;GRAPHDB&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="93" width="154" x="-25.120000000000005" y="3164.8" as="geometry" />
+          <mxGeometry height="93" width="154" x="-5.0000000000000036" y="3164.3" as="geometry" />
         </mxCell>
-        <mxCell id="L9BmeUymuSlMveWFXeDk-98" edge="1" parent="1" source="L9BmeUymuSlMveWFXeDk-99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.039;exitY=1;exitDx=0;exitDy=0;entryX=0.445;entryY=0.005;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="L9BmeUymuSlMveWFXeDk-102">
-          <mxGeometry relative="1" x="0.5901" as="geometry" />
-        </mxCell>
-        <mxCell id="L9BmeUymuSlMveWFXeDk-99" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Flow conversationnel SPARQL&lt;/span&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="103.7" width="365" x="424.88" y="2615.3" as="geometry" />
+        <mxCell id="L9BmeUymuSlMveWFXeDk-99" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Flow conversationnel SPARQL&lt;/span&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="171" width="365" x="418" y="2725" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-100" edge="1" parent="1" source="L9BmeUymuSlMveWFXeDk-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="L9BmeUymuSlMveWFXeDk-109">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-101" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Fichiers TTL ontologie&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="139.5" x="894.88" y="2629.3" as="geometry" />
+          <mxGeometry height="40" width="139.5" x="901" y="2587" as="geometry" />
         </mxCell>
-        <mxCell id="L9BmeUymuSlMveWFXeDk-102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Génération SPARQL&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="139.5" x="544.9999999999999" y="2836" as="geometry" />
+        <mxCell id="L9BmeUymuSlMveWFXeDk-102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#E5F0FC;strokeColor=#6c8ebf;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;MlModelTool&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="139.5" x="610.9999999999999" y="2824" as="geometry" />
         </mxCell>
-        <mxCell id="L9BmeUymuSlMveWFXeDk-103" edge="1" parent="1" source="L9BmeUymuSlMveWFXeDk-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#7F00FF;" target="L9BmeUymuSlMveWFXeDk-102">
+        <mxCell id="L9BmeUymuSlMveWFXeDk-103" edge="1" parent="1" source="L9BmeUymuSlMveWFXeDk-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#7F00FF;" target="L9BmeUymuSlMveWFXeDk-102">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-104" edge="1" parent="1" source="L9BmeUymuSlMveWFXeDk-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#7F00FF;" target="L9BmeUymuSlMveWFXeDk-96">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-105" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#3C759C;fillColor=#EAFFFF;" value="LLM" vertex="1">
-          <mxGeometry height="40" width="71" x="676.88" y="3041.3" as="geometry" />
+          <mxGeometry height="40" width="71" x="645.25" y="3049" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-106" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#E5F0FC;strokeColor=#6c8ebf;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Modèle LLM&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="139.5" x="623.25" y="2629.3" as="geometry" />
+          <mxGeometry height="40" width="139.5" x="448" y="2824" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-107" edge="1" parent="1" source="L9BmeUymuSlMveWFXeDk-109" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="L9BmeUymuSlMveWFXeDk-116">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-109" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="SHELL" vertex="1">
-          <mxGeometry height="80" width="80" x="924.63" y="2708" as="geometry" />
+          <mxGeometry height="80" width="80" x="903.75" y="2627" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-112" edge="1" parent="1" source="L9BmeUymuSlMveWFXeDk-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="L9BmeUymuSlMveWFXeDk-97">
           <mxGeometry relative="1" as="geometry" />
@@ -379,14 +376,20 @@
         <mxCell id="L9BmeUymuSlMveWFXeDk-115" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="UI RADAR" vertex="1">
           <mxGeometry height="60" width="120" x="-5.000000000000001" y="2748.5" as="geometry" />
         </mxCell>
-        <mxCell id="L9BmeUymuSlMveWFXeDk-118" edge="1" parent="1" source="L9BmeUymuSlMveWFXeDk-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="L9BmeUymuSlMveWFXeDk-117">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="L9BmeUymuSlMveWFXeDk-126" edge="1" parent="1" source="L9BmeUymuSlMveWFXeDk-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="L9BmeUymuSlMveWFXeDk-117">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="621" y="2667" />
+              <mxPoint x="621" y="2708.2" />
+              <mxPoint x="681.2" y="2708.2" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-116" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Index TTL ontologies&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="139.5" x="674" y="2728" as="geometry" />
+          <mxGeometry height="40" width="139.5" x="641" y="2647" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-117" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#E5F0FC;strokeColor=#6c8ebf;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;SearchIndexTool&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="139.5" x="442" y="2661" as="geometry" />
+          <mxGeometry height="40" width="139.5" x="611.37" y="2759" as="geometry" />
         </mxCell>
         <mxCell id="L9BmeUymuSlMveWFXeDk-122" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Question NLF + memory_id" vertex="1">
           <mxGeometry height="30" width="238" x="117" y="2746" as="geometry" />
