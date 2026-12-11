@@ -610,14 +610,14 @@
         <mxCell id="25kEj7YqQu1ic2brktHD-22" edge="1" parent="1" source="25kEj7YqQu1ic2brktHD-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="25kEj7YqQu1ic2brktHD-21">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="25kEj7YqQu1ic2brktHD-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Pipeline consumer&lt;br&gt;osmoz-data" vertex="1">
+        <mxCell id="25kEj7YqQu1ic2brktHD-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Pipeline consumer&lt;br&gt;epg-data" vertex="1">
           <mxGeometry height="60" width="120" x="-319" y="474" as="geometry" />
         </mxCell>
-        <mxCell id="25kEj7YqQu1ic2brktHD-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;p&gt;&lt;strong&gt;nested-osmoz-data-001&lt;/strong&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="-626.5" y="617" as="geometry" />
+        <mxCell id="25kEj7YqQu1ic2brktHD-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;p&gt;&lt;strong&gt;nested-osmoz-data&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong style=&quot;color: rgb(128, 128, 128);&quot;&gt;alias&lt;/strong&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="127.5" x="-629.5" y="617" as="geometry" />
         </mxCell>
-        <mxCell id="25kEj7YqQu1ic2brktHD-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;p&gt;&lt;strong&gt;nested-epg-001&lt;/strong&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="-319" y="617" as="geometry" />
+        <mxCell id="25kEj7YqQu1ic2brktHD-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;p&gt;&lt;strong&gt;nested-epg-YYYY-MM&lt;br&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;alias&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="-329" y="617" as="geometry" />
         </mxCell>
         <mxCell id="25kEj7YqQu1ic2brktHD-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Elasticsearch - SOURCE" vertex="1">
           <mxGeometry height="30" width="422" x="-624" y="44" as="geometry" />
