@@ -472,7 +472,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="A5HLsXjygjX-b0nC1etP" name="INGESTION ELK TO OPS">
-    <mxGraphModel dx="1837" dy="918" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2218" dy="918" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -488,7 +488,7 @@
         <mxCell id="25kEj7YqQu1ic2brktHD-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="&lt;div&gt;&lt;p&gt;&lt;strong&gt;Logstash&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="74" width="513" x="-669" y="467" as="geometry" />
         </mxCell>
-        <mxCell id="paZIfDTi0Ulp7LzueD8D-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
           <mxGeometry height="455" width="522" x="172" y="678" as="geometry" />
         </mxCell>
         <mxCell id="paZIfDTi0Ulp7LzueD8D-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
@@ -509,7 +509,7 @@
         <mxCell id="paZIfDTi0Ulp7LzueD8D-16" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-14">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="paZIfDTi0Ulp7LzueD8D-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;SCRIPT&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Parcours récursif du mapping&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Conversion object -&amp;gt; nested&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127)); background-color: transparent;&quot;&gt;Filtrage des settings&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Génération template json&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#9673a6;fillColor=#e1d5e7;align=center;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;SCRIPT&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Parcours récursif du mapping&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Conversion object -&amp;gt; nested&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127)); background-color: transparent;&quot;&gt;Filtrage des settings&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Génération template json&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="82" width="257" x="287" y="207" as="geometry" />
         </mxCell>
         <mxCell id="paZIfDTi0Ulp7LzueD8D-10" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-5">
