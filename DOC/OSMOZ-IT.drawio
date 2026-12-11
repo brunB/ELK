@@ -476,6 +476,9 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="25kEj7YqQu1ic2brktHD-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="154" width="625" x="-718" y="37" as="geometry" />
+        </mxCell>
         <mxCell id="25kEj7YqQu1ic2brktHD-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
           <mxGeometry height="438" width="625" x="-718" y="304" as="geometry" />
         </mxCell>
@@ -577,29 +580,14 @@
             <mxPoint x="431" y="1006.69" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="25kEj7YqQu1ic2brktHD-17" edge="1" parent="1" source="25kEj7YqQu1ic2brktHD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="25kEj7YqQu1ic2brktHD-3">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="25kEj7YqQu1ic2brktHD-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;p&gt;&lt;strong&gt;osmoz-data&lt;/strong&gt;&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="206" x="-670" y="97" as="geometry" />
+          <mxGeometry height="60" width="206" x="-669" y="97" as="geometry" />
         </mxCell>
-        <mxCell id="25kEj7YqQu1ic2brktHD-18" edge="1" parent="1" source="25kEj7YqQu1ic2brktHD-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="25kEj7YqQu1ic2brktHD-4">
+        <mxCell id="25kEj7YqQu1ic2brktHD-28" edge="1" parent="1" source="25kEj7YqQu1ic2brktHD-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="25kEj7YqQu1ic2brktHD-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="25kEj7YqQu1ic2brktHD-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;epg&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="206" x="-363" y="97" as="geometry" />
-        </mxCell>
-        <mxCell id="25kEj7YqQu1ic2brktHD-9" edge="1" parent="1" source="25kEj7YqQu1ic2brktHD-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="25kEj7YqQu1ic2brktHD-7">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="25kEj7YqQu1ic2brktHD-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 50%;&quot;&gt;&lt;p&gt;&lt;strong&gt;Logstash&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Pipeline producteur&lt;/span&gt;&lt;/p&gt;&lt;p&gt;osmoz-data&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="206" x="-670" y="211" as="geometry" />
-        </mxCell>
-        <mxCell id="25kEj7YqQu1ic2brktHD-10" edge="1" parent="1" source="25kEj7YqQu1ic2brktHD-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="25kEj7YqQu1ic2brktHD-8">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="25kEj7YqQu1ic2brktHD-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;p&gt;&lt;strong&gt;Logstash&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Pipeline producteur&lt;/span&gt;&lt;/p&gt;&lt;p&gt;epg&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="206" x="-363" y="211" as="geometry" />
         </mxCell>
         <mxCell id="25kEj7YqQu1ic2brktHD-16" edge="1" parent="1" source="25kEj7YqQu1ic2brktHD-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="25kEj7YqQu1ic2brktHD-13">
           <mxGeometry relative="1" as="geometry" />
@@ -636,6 +624,9 @@
         </mxCell>
         <mxCell id="25kEj7YqQu1ic2brktHD-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Opensearch - DESTINATION" vertex="1">
           <mxGeometry height="30" width="422" x="-616.5" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="25kEj7YqQu1ic2brktHD-27" edge="1" parent="1" source="25kEj7YqQu1ic2brktHD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.201;entryY=0.041;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="25kEj7YqQu1ic2brktHD-5">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
