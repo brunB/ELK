@@ -472,10 +472,99 @@
     </mxGraphModel>
   </diagram>
   <diagram id="A5HLsXjygjX-b0nC1etP" name="INGESTION ELK TO OPS">
-    <mxGraphModel dx="1212" dy="1102" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1757" dy="1597" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="455" width="522" x="172" y="678" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="612" width="337" x="247" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-7" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 0%;&quot;&gt;&lt;p&gt;Récupération des mappings Elasticsearch&lt;br&gt;&lt;/p&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;GET /index/_mapping&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36" width="274" x="278" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-8" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 10%;&quot;&gt;&lt;p&gt;Récupération des settings nécessaires&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;GET /index/_settings&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36" width="274" x="278" y="137" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-16" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;SCRIPT&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Parcours récursif du mapping&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Conversion object -&amp;gt; nested&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(128, 128, 128), rgb(127, 127, 127)); background-color: transparent;&quot;&gt;Filtrage des settings&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Génération template json&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="82" width="257" x="287" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-10" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;p&gt;Vérification compatibilité OPS&lt;/p&gt;" vertex="1">
+          <mxGeometry height="36" width="274" x="278" y="408" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-12" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;p&gt;Création de l&#39;index template + index&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="36" width="274" x="278" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;p&gt;Chargement des données&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="36" width="274" x="278" y="566" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-15" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 10%;&quot;&gt;&lt;p&gt;Simulation du template&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;POST /_index_template/_simulate&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36" width="274" x="278.5" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-24" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;p&gt;&lt;code style=&quot;color: rgb(0, 0, 0);&quot;&gt;settings-elk.json&lt;/code&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Configuration source&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Analyseurs et paramètres fonctionnels&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="71" width="213" x="198" y="699" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-25" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 100%;&quot;&gt;&lt;p&gt;&lt;code&gt;config/osmoz-data.json&lt;/code&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Configuration d&#39;exploitationShards, replicas, refresh, limites&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="71" width="213" x="452" y="699" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-27" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;p&gt;&lt;span&gt;&lt;code&gt;filter-settings.jq&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Filtrage des settings ELK&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Fusion avec la configuration d&#39;exploitation&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Priorité aux valeurs définies dans config/&lt;/span&gt;&lt;/div&gt;" id="paZIfDTi0Ulp7LzueD8D-22">
+          <mxCell parent="1" style="text;whiteSpace=wrap;html=1;align=center;" vertex="1">
+            <mxGeometry height="89" width="229.5" x="316.5" y="823" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;p&gt;&lt;code&gt;settings-ops.json&lt;/code&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Settings consolidés&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="41" width="467" x="198" y="937" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-31" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;&lt;code&gt;settings-ops.json&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="213" x="198" y="1008" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-32" edge="1" parent="1" source="paZIfDTi0Ulp7LzueD8D-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="paZIfDTi0Ulp7LzueD8D-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;code&gt;mapping-ops.json&lt;/code&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="213" x="452" y="1008" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;p&gt;&lt;code&gt;index-template.json&lt;/code&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;Template OpenSearch final&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="41" width="467" x="197.75" y="1071" as="geometry" />
+        </mxCell>
+        <mxCell id="paZIfDTi0Ulp7LzueD8D-34" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;width=8;endSize=3;fillColor=#f5f5f5;strokeColor=#666666;endWidth=7;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="431" y="981.79" as="sourcePoint" />
+            <mxPoint x="431" y="1006.69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
